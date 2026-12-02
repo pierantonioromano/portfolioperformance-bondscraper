@@ -1,13 +1,13 @@
 {
-	"updated_at": "2026-12-01T06:16:06Z",
+	"updated_at": "2026-12-02T13:21:24Z",
 	"bonds": [
 		{
 			"isin": "EU000A4EG021",
 			"name": "Eu Next Gen Ukr Fa Fx 2.5% Oct30 Eur",
 			"provider": "borsa_italiana",
-			"last_date": "2026-11-30T00:00:00Z",
-			"last_close": 96.92,
-			"total_quotes": 54,
+			"last_date": "2026-12-01T00:00:00Z",
+			"last_close": 96.78,
+			"total_quotes": 55,
 			"json_file": "out/EU000A4EG021.json",
 			"status": "success"
 		}
